@@ -6,7 +6,6 @@
 
 Decentralized infrastructure for sovereign data governance, with behavioral health as the proving ground.
 
-**[evidence.futuresystemslab.io](https://evidence.futuresystemslab.io)** — public evidence portfolio documenting deployed contracts, system architecture, and independent verification.
 
 ---
 
