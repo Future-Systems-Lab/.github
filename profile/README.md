@@ -4,57 +4,37 @@
 
 **SOVEREIGN by Design**
 
-Decentralized infrastructure for sovereign data governance, with behavioral health as the proving ground.
+Applied technology development focused on AI governance, blockchain, decentralized identity, digital health, and interoperable systems.
 
+## Platforms & Research
 
----
+- **EncryptHealth** — consent-based authentication and access management
+- **HypnoNeuro** — interactive wellness education
+- **SovereignLedger** — blockchain-based session attestation
+- **AlchemistForge** — encrypted journaling and engagement recording
+- **NeuroBalance** — wearable and biosensor integration (in development)
 
-## What FSL Is
+Additional work includes HL7-to-FHIR integration, self-hosted cryptocurrency payments, multi-agent AI orchestration, and Web3 education. Blockchain demonstrations include Ethereum Sepolia testnet deployments.
 
-A deployed multi-platform Web3 ecosystem built on wallet-signed consent:
+## Intellectual Property & Publication
 
-- **EncryptHealth** — sovereign guide portal with EIP-191 authentication
-- **HypnoNeuro** — wellness-engagement platform organized around neurotransmitter systems
-- **SovereignLedger** — on-chain governance and session attestation
-- **AlchemistForge** — permissionless behavioral health engagement recording
-- **NeuroBalance** — biosensor integration layer (scaffolded)
+Proprietary repositories remain private. Related U.S. provisional patent applications have been filed.
 
-Four platform surfaces on a unified backend (EncryptHealth); HypnoNeuro, SovereignLedger, and AlchemistForge are delivered through encrypthealth.io. One scaffolded (NeuroBalance). 11 smart contracts on Ethereum Sepolia (10 current, 1 superseded).
-
-### Why most repositories here are private
-FSL's platform repositories contain deployment configuration and work covered by two pending U.S. provisional patent applications (64/063,037 and 64/106,748). The evidence portfolio is the public window: every deployed contract address is listed and independently verifiable on Sepolia Blockscout.
-
-## Architecture
-
-EIP-191 wallet-signed consent unifies authentication, informed consent, session authorization, and data attribution into a single cryptographic signature event. The system holds zero protected health information by architectural design — outside HIPAA regulatory scope structurally, not by compliance claim. Hybrid on-chain/off-chain data model. Client-side AES-256-GCM encryption is deployed on the AlchemistForge path; bilateral session-key derivation (Phase 5) is the focus of ongoing research.
-
-## Research
-
-*EIP-191 Consent Architecture for Sovereign Behavioral Health Data Governance: A Hybrid On-Chain/Off-Chain Implementation* — manuscript prepared for Blockchain in Healthcare Today (BHTY).
-
-Proposed Doctor of Engineering applied project at Arizona State University.
-
-## Intellectual Property
-
-- **U.S. Provisional Patent No. 64/063,037** — filed May 2026 — single-signer EIP-191 wallet-signed consent architecture, zero-PHI constraint, Sovereign Guide attestation model. Assigned to Future Systems Lab LLC.
-- **U.S. Provisional Patent No. 64/106,748** — filed July 2026 — bilateral dual-signature consent protocol (EIP-191 + EIP-712), HKDF session-key derivation. Assigned to Future Systems Lab LLC.
-- **USPTO Trademark Serial No. 99533250** — "Future Systems Lab," Class 42, filed December 2025
-- **USPTO Trademark Serial No. 99821948** — "Future Systems Lab," Class 35, filed May 2026
+*EIP-191 Consent Architecture for Sovereign Behavioral Health Data Governance: A Hybrid On-Chain/Off-Chain Implementation* — accepted for publication in Blockchain in Healthcare Today.
 
 ## Open-Source Contributions
 
-| Repository | PR | Description | Status |
-|---|---|---|---|
-| [bcgov/aries-vcr](https://github.com/bcgov/aries-vcr/pull/811) | #811 | Healthcare verifiable-credential schema examples + validation | Merged |
-| [openmrs/openmrs-module-fhir2](https://github.com/openmrs/openmrs-module-fhir2/pull/577) | #577 | FHIR CodeableConcept normalization utility + tests (Java) | Open |
-| [openmrs/openmrs-contrib-fhir2-ig](https://github.com/openmrs/openmrs-contrib-fhir2-ig/pull/63) | #63 | macOS build documentation for FHIR2 IG | Open |
+| Repository | Contribution | Status |
+|---|---|---|
+| [Aries VCR #811](https://github.com/bcgov/aries-vcr/pull/811) | Healthcare verifiable credentials | Merged |
+| [Open Integration Engine #15](https://github.com/OpenIntegrationEngine/docs-website/pull/15) | Build documentation | Merged |
+| [Open Integration Engine #22](https://github.com/OpenIntegrationEngine/docs-website/pull/22) | Installer security documentation | Merged |
+| [OpenMRS FHIR IG #63](https://github.com/openmrs/openmrs-contrib-fhir2-ig/pull/63) | macOS build documentation | Open |
 
 ## Founder
 
-**Margarita Montañez Davenport**, D.N.Psy., BCHN, CBHP
+**Margarita Montañez Davenport** — Founder & CEO
 
-Weekly contributing author at [America Out Loud](https://www.americaoutloud.news/author/meg-montanez-davenport/)
+[Professional CV](https://futuresystemslab.io/cv) · [Future Systems Lab](https://futuresystemslab.io) · [LinkedIn](https://www.linkedin.com/in/margarita-monta%C3%B1ez-davenport-680652226/) · [ORCID](https://orcid.org/0009-0001-4536-3070)
 
-future.systems.lab@proton.me · [futuresystemslab.io](https://futuresystemslab.io) · [LinkedIn](https://www.linkedin.com/in/margarita-monta%C3%B1ez-davenport-680652226/) · ORCID: [0009-0001-4536-3070](https://orcid.org/0009-0001-4536-3070)
-
-[View Full CV](https://evidence.futuresystemslab.io/cv)
+[Professional email](mailto:future.systems.lab@proton.me)
